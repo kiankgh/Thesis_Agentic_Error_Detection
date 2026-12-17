@@ -1,0 +1,12 @@
+pandas==2.3.3
+pydantic==2.13.5
+langchain==1.4.7
+numpy
+scipy
+rapidfuzz
+scikit-learn
+langchain-core
+langchain-openai
+langchain-mistralai
+python-dotenv
+raha
